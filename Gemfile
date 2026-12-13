@@ -1,7 +1,7 @@
 source 'https://rubygems.org'
 
 # Static site generator.
-gem 'nanoc', '~> 4.11'
+gem 'nanoc', '~> 4.14.8'
 
 # About `:nanoc` group, see <https://nanoc.ws/doc/cli/#bundler-integration>.
 group :nanoc do
@@ -24,7 +24,7 @@ gem 'sass'
 gem 'pygments.rb'
 
 # Required for tags system.
-gem 'rgl', '~> 0.5.3'
+gem 'rgl', '~> 0.6.7'
 
 # Required for `Nanoc::Helpers::XMLSitemap`.
 gem 'builder'
