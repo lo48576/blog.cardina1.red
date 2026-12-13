@@ -29,6 +29,10 @@ html[xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja" prefix="og: ht
     == render '/part/metadata-for-sns.*'
     / Generator.
     meta[name="generator" content="Nanoc #{Nanoc::VERSION}"]
+    / Analytics.
+    /! Author's private Umami instance
+    script[defer="defer" src="https://umami.tontoka.immo/script.js" data-website-id="01a27166-5757-76dc-906b-f4d5f6c709a5"]
+      /!
   body
     div#page-header-wrapper
       header#page-header
